@@ -83,6 +83,9 @@ footer {
       {{- end }}
     </title>
     {{ hugo.Generator }}
+    {{- if and (ne .Kind "404") (ne .RelPermalink "/blog/404.html") }}
+    <link rel="canonical" href="{{ .Permalink }}">
+    {{- end }}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">

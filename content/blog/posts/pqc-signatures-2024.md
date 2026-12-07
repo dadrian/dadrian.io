@@ -230,7 +230,7 @@ ML-DSA for the Web PKI in its current form is also impossible.
 [nist-sig-fast]: https://csrc.nist.gov/projects/pqc-dig-sig
 [ietf-pqc]: https://wiki.ietf.org/group/sec/PQCAgility
 [filippo-grover]: https://words.filippo.io/dispatches/post-quantum-age/
-[dadrian-certs-explained]: https://dadrian.io/blog/posts/certificates-explained
+[dadrian-certs-explained]: https://dadrian.io/blog/posts/certificates-explained/
 [ml-kem]: https://csrc.nist.gov/pubs/fips/203/ipd
 [ml-dsa]: https://csrc.nist.gov/pubs/fips/204/ipd
 [chrome-kyber]: https://blog.chromium.org/2023/08/protecting-chrome-traffic-with-hybrid.html

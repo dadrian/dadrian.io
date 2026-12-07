@@ -1,4 +1,4 @@
-baseURL = "https://dadrian.io"
+baseURL = "https://dadrian.io/"
 defaultContentLanguage = "en-us"
 languageCode = "en"
 locale = "en-us"
