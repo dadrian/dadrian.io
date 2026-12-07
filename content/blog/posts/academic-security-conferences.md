@@ -19,8 +19,7 @@ This is a rundown of the "big four" top-tier academic conferences in computer se
 
 * [Usenix Security (USENIX)](https://www.usenix.org/conference/usenixsecurity19): This is my personal favorite. Unsurprisingly, it's hosted by the Usenix Assocation. It takes place during August, and moves around. It usually hops between east and west coast. Recent locations include San Diego, Washington D.C., Austin, Vancouver, and Baltimore.
 
-* [ACM Communications on Computer Security (CCS)]([www.sigsac.org/ccs.html](https://www.sigsac.org/ccs.html)
-): Everyone just calls this CCS. It's probably the largest of the top-tier conferences. It takes place in October, and moves around. Recent locations include Scottsdale, Denver,  Vienna, Dallas, and Toronto.
+* [ACM Communications on Computer Security (CCS)](https://www.sigsac.org/ccs.html): Everyone just calls this CCS. It's probably the largest of the top-tier conferences. It takes place in October, and moves around. Recent locations include Scottsdale, Denver,  Vienna, Dallas, and Toronto.
 
 ## Cryptography Conferences
 

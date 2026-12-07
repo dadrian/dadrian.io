@@ -5,5 +5,5 @@ pages_build_output_dir = "./public"
 HUGO_VERSION = "0.163.3"
 
 [env.production.vars]
-HUGO_BASEURL = "https://dadrian.io"
+HUGO_BASEURL = "https://dadrian.io/"
 HUGO_VERSION = "0.163.3"
