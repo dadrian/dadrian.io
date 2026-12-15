@@ -27,3 +27,4 @@ layout = "bio"
 22. Writing academic papers is also storytelling. So is pitching a startup.
 23. The best defense against layoffs is to not join useless teams, and to do a good job (estarkism).
 24. It's more fun to have fun than to not have fun.
+25. You should do a good job, and just make sure that the jury will not vote to convict.
